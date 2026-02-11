@@ -1,1 +1,1 @@
-# Prime-number.java
+#Java Programs This repository contains basic Java programs created while learning Java. ## Programs Included - Prime Number Program ## Language Used - Java ## Author Nikhitha GitHub Profile: https://github.com/Nikhitha-Codes
